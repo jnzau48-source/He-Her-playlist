@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Claudia Playlist Universe 🎧
+  </title>
+
+  <link rel="stylesheet" href="playlist.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND VIDEO -->
+  <video
+    id="bg-video"
+    autoplay
+    muted
+    loop
+    playsinline
+  >
+
+    <source
+      src="video/birthday-party.mp4"
+      type="video/mp4"
+    >
+
+  </video>
+
+  <!-- DARK OVERLAY -->
+  <div class="overlay"></div>
+
+  <!-- PARTICLES -->
+  <div id="particles"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+
+    <div class="logo">
+      ClaudiaMix 💜
+    </div>
+
+    <div class="nav-buttons">
+
+      <button id="shuffle-btn">
+        Shuffle ✨
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>
+        Playlist Universe 🎧
+      </h1>
+
+      <p>
+        Press play and drift.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- PLAYLIST -->
+  <section class="playlist-section">
+
+    <div class="playlist-grid">
+
+      <!-- SONG 1 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          01
+        </div>
+
+        <img
+          src="images/lipstick.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Lipstick</h3>
+          <span>Vybz Kartel</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/lipstick.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 2 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          02
+        </div>
+
+        <img
+          src="images/candles.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Candles</h3>
+          <span>Juice WRLD</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/candles.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 3 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          03
+        </div>
+
+        <img
+          src="images/meant-to-be.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Meant to be</h3>
+          <span>Juice WRLD</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/meant-to-be.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 4 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          04
+        </div>
+
+        <img
+          src="images/drink-up.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Drink up</h3>
+          <span>Vybz Kartel</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/drink-up.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 5 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          05
+        </div>
+
+        <img
+          src="images/fell-apart.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Fell apart</h>
+          <span>Vybz Kartel</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/fell-apart.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+ <!-- SONG 6 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          06
+        </div>
+
+        <img
+          src="images/hi.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Hi</h3>
+          <span>Vybz Kartel</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/hi.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 7 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          07
+        </div>
+
+        <img
+          src="images/space-cardet.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Space cardet</h3>
+          <span>Metro Boomin</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/space-cardet.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+ <!-- SONG 8 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          08
+        </div>
+
+        <img
+          src="images/anyweh.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Anyweh</h3>
+          <span>Ayetian</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/anyweh.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 9 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          09
+        </div>
+
+        <img
+          src="images/slut-me-out.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Slut me out</h3>
+          <span>NLE CHOPPA</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/slut-me-out.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+ <!-- SONG 10 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          10
+        </div>
+
+        <img
+          src="images/pretty-rockstar.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Pretty rockstar</h3>
+          <span>Kraff</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/pretty-rockstar.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 11 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          11
+        </div>
+
+        <img
+          src="images/easy-on-me.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Easy on me</h3>
+          <span>Adele</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/easy-on-me.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+ <!-- SONG 12 -->
+      <div class="song-card">
+
+        <div class="song-number">
+         12
+        </div>
+
+        <img
+          src="images/let-her-go.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Let her go</h3>
+          <span>Ed sheraan</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="let-her-go.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 13 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          13
+        </div>
+
+        <img
+          src="images/love-yourself.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Love yourself</h3>
+          <span>Justin Beiber</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/love-yourself.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+ <!-- SONG 14 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          14
+        </div>
+
+        <img
+          src="images/arcade.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Arcade</h3>
+          <span>Duncan Laurance</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/arcade.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 15 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          15
+        </div>
+
+        <img
+          src="images/eastside.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Eastside</h3>
+          <span>Benny Blanco</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/eastside.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+ <!-- SONG 16 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          16
+        </div>
+
+        <img
+          src="images/beautiful-mistake.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Beautiful mistake</h3>
+          <span>Maroon 5</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/beautiful-mistake.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 17 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          17
+        </div>
+
+        <img
+          src="images/i-like-me-better.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>I like me better</h3>
+          <span>Lauv</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/i-like-me-better.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>	
+ <!-- SONG 18 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          18
+        </div>
+
+        <img
+          src="images/play.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Play</h3>
+          <span>Alan Walker</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/play.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+
+      <!-- SONG 19 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          19
+        </div>
+
+        <img
+          src="images/photograph.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Photograph</h3>
+          <span>Ed sheraan</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/photograph.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+<!-- SONG 20 -->
+      <div class="song-card">
+
+        <div class="song-number">
+          20
+        </div>
+
+        <img
+          src="images/apocalypse.jpg"
+          alt="cover"
+        >
+
+        <div class="song-info">
+          <h3>Apocalypse</h3>
+          <span>Cigarettes after sex</span>
+        </div>
+
+        <audio controls>
+          <source
+            src="audio/apocalypse.mp3"
+            type="audio/mpeg"
+          >
+        </audio>
+
+      </div>
+      
+
+
+    </div>
+
+  </section>
+
+  <script src="playlist.js"></script>
+
+</body>
+</html>
